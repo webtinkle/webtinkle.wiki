@@ -6,7 +6,7 @@ webtinkle remove <domain>
 
 # What it does?
 
-It removes the `<domain>.conf` and `<domain>.wtk` files from the folder pointed by "nginx.configPath" if they exists.
+It removes the `<domain>.conf` and `<domain>.wtk` files if they exists in the folder pointed by "nginx.configFolder".
 
 
 # Options
