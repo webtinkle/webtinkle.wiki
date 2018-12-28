@@ -6,7 +6,7 @@ webtinkle add <domain> -t <templateName>
 
 # What it does?
 
-It loads the template `<templateName>` and execute it in order to generate a file named `<domain>.conf` inside of the folder pointed by "nginx.configPath", containing generated NGINX configuration. It also create another file named `<domain>.wtk` containing data about the template generation.
+It loads the template `<templateName>` and execute it in order to generate a file named `<domain>.conf` inside of the folder pointed by "nginx.configFolder", containing generated NGINX configuration. It also create another file named `<domain>.wtk` containing data about the template generation.
 
 
 # Options
